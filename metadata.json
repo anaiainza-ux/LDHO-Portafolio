@@ -1,0 +1,6 @@
+{
+  "name": "Virtual Materials Lab Explorer",
+  "description": "An interactive spatial clean room explorer for the Laboratorio de Dispositivos Híbridos Optoelectrónicos (LDHO) at Tecnológico de Monterrey.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
